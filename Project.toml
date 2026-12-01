@@ -1,6 +1,6 @@
 name = "Jurules"
 uuid = "f07309ef-7d81-467e-befa-8919815e86eb"
-authors = ["mdouglaswilliams and contributors"]
+authors = ["M. Douglas Williams and contributors"]
 version = "0.1.0"
 
 [compat]
